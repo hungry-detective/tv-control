@@ -1,0 +1,8 @@
+# build output and runtime files (the release zip carries the binaries)
+source/pc-app/target/
+data/
+scrcpy/
+*.exe
+*.apk
+*.idsig
+dist/
